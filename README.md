@@ -3,8 +3,7 @@
 
 I'm a Brazilian developer engaged on technology, games, and sec, always eager to learn, build, and explore new ideas. Currently:
 
-- 🎓 I'm studying Computer Science at Unifesp.
-- 🎮 I am creating a Reinforcement Learning AI that plays OSU!.
+- 🎮 I am creating a Reinforcement Learning AI that plays OSU! using computer vision.
 - 🎨 I like to play TTRPG and videogames.
 
 ## 🚀 Skills
